@@ -4,14 +4,14 @@ MOOD = 'happy'
 ENV = 'casa'
 COSTUME = 'winter'
 LINES = [
-    ('p1', 'pimo', '¡Hoy es 24 de diciembre! ¡Nochebuena!', 12, 4.2),
+    ('p4', 'pimo', '¡Hoy es veinticuatro de diciembre!', 12, 4.2),
     ('l1', 'luma', 'Nochebuena es la noche antes de Navidad.', 119, 4.5),
     ('b1', 'bopi', 'Muchas familias se juntan para cenar.', 233, 4.2),
     ('p2', 'pimo', '¡En mi casa cenamos con los abuelos!', 340, 4.2),
     ('l2', 'luma', 'En la mía ponemos un belén.', 447, 3.5),
     ('b2', 'bopi', 'En otras casas cantan canciones juntos.', 537, 4.4),
     ('l3', 'luma', 'Cada familia lo celebra a su manera.', 649, 4.2),
-    ('p3', 'pimo', '¡Nochebuena es la noche del 24!', 756, 3.8),
+    ('p5', 'pimo', '¡Nochebuena es la noche del veinticuatro!', 756, 3.8),
 ]
 SFX = []
 META = {

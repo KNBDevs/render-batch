@@ -1,5 +1,5 @@
 FPS = 24
-TOTAL = 937
+TOTAL = 952
 MOOD = 'happy'
 ENV = 'casa'
 COSTUME = 'winter'
@@ -11,7 +11,7 @@ LINES = [
     ('l2', 'luma', 'En la mía ponemos un belén.', 447, 3.5),
     ('b2', 'bopi', 'En otras casas cantan canciones juntos.', 537, 4.4),
     ('l3', 'luma', 'Cada familia lo celebra a su manera.', 649, 4.2),
-    ('p5', 'pimo', '¡Nochebuena es la noche del veinticuatro!', 756, 3.8),
+    ('p5', 'pimo', '¡Nochebuena es la noche del veinticuatro!', 756, 4.6),
 ]
 SFX = []
 META = {

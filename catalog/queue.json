@@ -1074,5 +1074,41 @@
   ],
   "batch": "navidad_2026",
   "publish_local": "2026-12-22T18:30"
+ },
+ {
+  "id": "nav26_05",
+  "template": "episode",
+  "status": "draft",
+  "title": "¿Por qué anochece tan pronto en invierno? 🌅🎄 El día más corto",
+  "cast": [
+   "bopi",
+   "moki"
+  ],
+  "batch": "navidad_2026",
+  "publish_local": "2026-12-24T18:30"
+ },
+ {
+  "id": "nav26_06",
+  "template": "episode",
+  "status": "draft",
+  "title": "¿Por qué anochece tan pronto en invierno? 🌅🎄 El día más corto",
+  "cast": [
+   "bopi",
+   "moki"
+  ],
+  "batch": "navidad_2026",
+  "publish_local": "2026-12-25T10:00"
+ },
+ {
+  "id": "edu_03",
+  "template": "episode",
+  "status": "draft",
+  "title": "¿Por qué anochece tan pronto en invierno? 🌅🎄 El día más corto",
+  "cast": [
+   "bopi",
+   "moki"
+  ],
+  "batch": "navidad_2026",
+  "publish_local": "2026-12-26T10:00"
  }
 ]

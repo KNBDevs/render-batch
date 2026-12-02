@@ -822,7 +822,8 @@
   "id": "colador_sol",
   "template": "episode",
   "status": "approved",
-  "immediate": false
+  "immediate": false,
+  "publish_local": "2026-12-06T10:00"
  },
  {
   "id": "naranja_flota",

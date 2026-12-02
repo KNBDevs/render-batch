@@ -1079,10 +1079,11 @@
   "id": "nav26_05",
   "template": "episode",
   "status": "draft",
-  "title": "¿Por qué anochece tan pronto en invierno? 🌅🎄 El día más corto",
+  "title": "¿Qué es la Nochebuena? 🌙🎄 La noche del 24 de diciembre",
   "cast": [
    "bopi",
-   "moki"
+   "luma",
+   "pimo"
   ],
   "batch": "navidad_2026",
   "publish_local": "2026-12-24T18:30"
@@ -1091,10 +1092,11 @@
   "id": "nav26_06",
   "template": "episode",
   "status": "draft",
-  "title": "¿Por qué anochece tan pronto en invierno? 🌅🎄 El día más corto",
+  "title": "¿Qué día es Navidad? 🎄🎁 El 25 de diciembre",
   "cast": [
-   "bopi",
-   "moki"
+   "bolita",
+   "moki",
+   "tuki"
   ],
   "batch": "navidad_2026",
   "publish_local": "2026-12-25T10:00"
@@ -1103,10 +1105,11 @@
   "id": "edu_03",
   "template": "episode",
   "status": "draft",
-  "title": "¿Por qué anochece tan pronto en invierno? 🌅🎄 El día más corto",
+  "title": "Cómo dar las gracias por un regalo 🎁🧦",
   "cast": [
+   "bolita",
    "bopi",
-   "moki"
+   "pimo"
   ],
   "batch": "navidad_2026",
   "publish_local": "2026-12-26T10:00"

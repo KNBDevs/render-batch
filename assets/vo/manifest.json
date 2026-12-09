@@ -8488,5 +8488,115 @@
   "engine": "gemini",
   "voice": "Zephyr",
   "dev": 0.65
+ },
+ "ep_nav26_08_p2": {
+  "hash": "1487ad47f841",
+  "dur": 1.3,
+  "text": "¡Feliz año nuevo!",
+  "asr": 1.0,
+  "heard": "¡Feliz año nuevo!",
+  "engine": "gemini",
+  "voice": "Puck",
+  "dev": -4.0
+ },
+ "ep_nav26_07_l1": {
+  "hash": "63402dd499f6",
+  "dur": 3.94,
+  "text": "Los Reyes Magos llegarán la noche del cinco al seis de enero.",
+  "asr": 0.92,
+  "heard": "Los Ríes Magos llegarán la noche del 5 al 6 de enero.",
+  "engine": "gemini",
+  "voice": "Leda",
+  "dev": -8.55
+ },
+ "ep_nav26_07_l2": {
+  "hash": "10dcc3e38969",
+  "dur": 3.28,
+  "text": "Muchas familias dejarán los zapatos preparados.",
+  "asr": 1.0,
+  "heard": "Muchas familias dejarán los zapatos preparados.",
+  "engine": "gemini",
+  "voice": "Leda",
+  "dev": -6.5
+ },
+ "ep_nav26_07_l3": {
+  "hash": "0cc1b0f2969f",
+  "dur": 3.5,
+  "text": "Y el seis de enero, muchas familias comen roscón.",
+  "asr": 1.0,
+  "heard": "Y el 6 de enero, muchas familias comen roscón.",
+  "engine": "gemini",
+  "voice": "Leda",
+  "dev": -7.2
+ },
+ "ep_nav26_07_l4": {
+  "hash": "4e28cb4f368b",
+  "dur": 2.42,
+  "text": "Cada familia lo celebra a su manera.",
+  "asr": 1.0,
+  "heard": "Cada familia lo celebra a su manera.",
+  "engine": "gemini",
+  "voice": "Leda",
+  "dev": -6.0
+ },
+ "ep_nav26_07_r1": {
+  "hash": "88f20e386101",
+  "dur": 3.36,
+  "text": "¡Luma! ¡Quedan pocos días para los Reyes!",
+  "asr": 1.0,
+  "heard": "¡Luma! ¡Quedan pocos días para los reyes!",
+  "engine": "gemini",
+  "voice": "Umbriel",
+  "dev": 4.96
+ },
+ "ep_nav26_07_r3": {
+  "hash": "c67ea26cbc7e",
+  "dur": 2.61,
+  "text": "¡Yo pondré los míos junto a la ventana!",
+  "asr": 1.0,
+  "heard": "Yo pondré los míos junto a la ventana.",
+  "engine": "gemini",
+  "voice": "Umbriel",
+  "dev": 8.36
+ },
+ "ep_nav26_07_r4": {
+  "hash": "cd916f3d581a",
+  "dur": 4.19,
+  "text": "¡Un roscón redondo, con frutas de colores!",
+  "asr": 1.0,
+  "heard": "Un roscón redondo con frutas de colores.",
+  "engine": "gemini",
+  "voice": "Umbriel",
+  "dev": 1.76
+ },
+ "ep_nav26_07_r5": {
+  "hash": "2cc7c5e5db1a",
+  "dur": 5.51,
+  "text": "Los Reyes Magos llegan la noche del cinco al seis de enero.",
+  "asr": 1.0,
+  "heard": "Los reyes magos llegan la noche del 5 al 6 de enero.",
+  "engine": "gemini",
+  "voice": "Umbriel",
+  "dev": 1.26
+ },
+ "ep_nav26_08_o1": {
+  "hash": "6b330881aaf6",
+  "dur": 1.85,
+  "text": "¡Las contamos con palmadas!",
+  "asr": 0.75,
+  "heard": "Las contamos con Paynadas.",
+  "engine": "gemini",
+  "voice": "Zephyr",
+  "dev": 2.65
+ },
+ "ep_nav26_08_b1": {
+  "hash": "203bcb1f6038",
+  "dur": 4.65,
+  "text": "Con la última campanada empieza el año nuevo.",
+  "asr": 1.0,
+  "heard": "Con la última campanada, empieza el año nuevo.",
+  "engine": "gemini",
+  "voice": "Iapetus",
+  "dev": 1.9
  }
 }

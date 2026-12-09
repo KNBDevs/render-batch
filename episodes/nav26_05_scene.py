@@ -28,7 +28,7 @@ TOPZ = Z0 + 0.66
 
 cal = N.calendar((-0.75, 0.9, TOPZ), '24', 'DIC', 2.3)
 N.show(cal, 6, None, 2.3)
-ring = N.ring((-0.75, 0.74, TOPZ + 0.53), F['p6'] + 30, N.RED, 0.26)
+ring = N.ring((-0.75, 0.74, TOPZ + 0.53), F['p8'] + 30, N.RED, 0.26)
 
 STRAW = M((0.86, 0.68, 0.32), rough=0.7)
 ROOF = M((0.45, 0.26, 0.14), rough=0.6, coat=0.2)
@@ -67,16 +67,16 @@ for k, (x, z) in enumerate(((0.45, 1.75), (0.85, 1.95), (0.6, 2.2))):
     K(n, 'location', F['l3'] - 2, (x + 0.1, -1.25, z + 0.25))
 
 B, O, G = N.BLUE, N.ORANGE, N.GREEN
-N.label('NOCHEBUENA', B, (0.0, -1.75, 2.1), 1.05, F['l1'] + 6, F['b1'] - 4, 0.26, 0.15)
-N.label('LA NOCHE ANTES DE NAVIDAD', O, (0.0, -1.75, 1.82), 1.45, F['l1'] + 34, F['b1'] - 4, 0.2, 0.09)
+N.label('NOCHEBUENA', B, (0.0, -1.75, 2.1), 1.05, F['l5'] + 6, F['b1'] - 4, 0.26, 0.15)
+N.label('LA NOCHE ANTES DE NAVIDAD', O, (0.0, -1.75, 1.82), 1.45, F['l5'] + 34, F['b1'] - 4, 0.2, 0.09)
 N.label('CENAR JUNTOS', G, (TX - 0.1, TY - 0.45, 1.25), 0.95, F['b1'] + 30, F['p2'] + 16, 0.22, 0.12)
 N.label('CON LOS ABUELOS', O, (TX - 0.1, TY - 0.45, 1.25), 1.05, F['p2'] + 24, F['l2'] - 4, 0.22, 0.11)
 N.label('UN BELÉN', B, (0.78, 0.6, 1.75), 0.75, F['l2'] + 30, F['b2'] - 4, 0.22, 0.12)
 N.label('CANTAR JUNTOS', G, (-0.05, -1.75, 2.1), 1.0, F['b2'] + 24, F['l3'] - 4, 0.24, 0.13)
-N.label('CADA FAMILIA', B, (0.0, -1.75, 2.12), 0.95, F['l3'] + 6, F['p7'] - 4, 0.24, 0.13)
-N.label('A SU MANERA', O, (0.0, -1.75, 1.86), 0.95, F['l3'] + 20, F['p7'] - 4, 0.22, 0.12)
-N.label('NOCHEBUENA', B, (-0.75, 0.5, 2.13), 0.95, F['p7'] + 20, TOTAL + 10, 0.22, 0.12)
-N.label('NOCHE DEL 24', O, (-0.75, 0.5, 1.9), 0.95, F['p7'] + 40, TOTAL + 10, 0.22, 0.12)
+N.label('CADA FAMILIA', B, (0.0, -1.75, 2.12), 0.95, F['l3'] + 6, F['b3'] - 4, 0.24, 0.13)
+N.label('A SU MANERA', O, (0.0, -1.75, 1.86), 0.95, F['l3'] + 20, F['b3'] - 4, 0.22, 0.12)
+N.label('NOCHEBUENA', B, (-0.75, 0.5, 2.13), 0.95, F['b3'] + 20, TOTAL + 10, 0.22, 0.12)
+N.label('NOCHE DEL 24', O, (-0.75, 0.5, 1.9), 0.95, F['b3'] + 40, TOTAL + 10, 0.22, 0.12)
 
 pimo = make('pimo', 1.3)
 luma = make('luma', 1.3)
@@ -89,10 +89,10 @@ T.turn(pimo, 0, 20)
 T.place(luma, 0, Vector((0.0, -1.45, Z0)))
 T.place(bopi, 0, Vector((0.8, -1.25, Z0)))
 T.turn(bopi, 0, -20)
-gesture(pimo, 'hops', F['p6'] + 4)
-T.arm(pimo, 'R', F['p6'] + 24, fwd=-80, out=40)
-T.rest_arm(pimo, 'R', F['p6'] + 70)
-gesture(luma, 'sway', F['l1'] + 4)
+gesture(pimo, 'hops', F['p8'] + 4)
+T.arm(pimo, 'R', F['p8'] + 24, fwd=-80, out=40)
+T.rest_arm(pimo, 'R', F['p8'] + 70)
+gesture(luma, 'sway', F['l5'] + 4)
 T.turn(bopi, F['b1'], -45)
 T.arm(bopi, 'L', F['b1'] + 10, fwd=-80, out=30)
 T.rest_arm(bopi, 'L', F['b1'] + 60)
@@ -106,7 +106,7 @@ gesture(bopi, 'sway', F['b2'] + 4)
 gesture(luma, 'sway', F['b2'] + 10)
 gesture(pimo, 'sway', F['b2'] + 16)
 gesture(luma, 'breathe', F['l3'] + 4)
-gesture(pimo, 'hops', F['p7'] + 4)
+gesture(bopi, 'hops', F['b3'] + 4)
 for ch, side in ((pimo, 'R'), (luma, 'L'), (bopi, 'L')):
     C.wave(ch, side, TOTAL - 44, cycles=2, period=9)
 
@@ -116,9 +116,9 @@ CAL = ((-0.1, -4.0, 1.7), (-0.1, -1.0, 1.35), 23)
 TB = ((2.05, -2.7, 1.4), (TX, TY, 0.72), 24)
 BL = ((0.78, -1.0, 1.4), (0.78, 0.95, 1.05), 26)
 HI = ((-0.75, -0.6, 1.5), (-0.75, 0.9, 1.4), 20)
-for a, b, pose in ((0, 40, OP), (44, F['l1'] - 4, W), (F['l1'] - 2, F['b1'] - 4, CAL), (F['b1'] - 2, F['l2'] - 4, TB),
-                   (F['l2'] - 2, F['b2'] - 4, BL), (F['b2'] - 2, F['l3'] - 4, W), (F['l3'] - 2, F['p7'] - 4, CAL),
-                   (F['p7'] - 2, TOTAL - 50, HI), (TOTAL - 48, TOTAL - 1, W)):
+for a, b, pose in ((0, 40, OP), (44, F['l5'] - 4, W), (F['l5'] - 2, F['b1'] - 4, CAL), (F['b1'] - 2, F['l2'] - 4, TB),
+                   (F['l2'] - 2, F['b2'] - 4, BL), (F['b2'] - 2, F['l3'] - 4, W), (F['l3'] - 2, F['b3'] - 4, CAL),
+                   (F['b3'] - 2, TOTAL - 50, HI), (TOTAL - 48, TOTAL - 1, W)):
     camkey(a, pose)
     camkey(b, pose)
 

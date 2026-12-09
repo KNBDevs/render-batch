@@ -5,12 +5,12 @@ ENV = 'patio'
 COSTUME = 'winter'
 LINES = [
     ('m1', 'moki', '¡Hoy es la última noche del año!', 12, 3.3),
-    ('t1', 'tuki', 'Es Nochevieja: el treinta y uno de diciembre.', 99, 4.2),
-    ('r1', 'ruki', 'A las doce, el reloj da doce campanadas.', 208, 4.0),
+    ('t1', 'tuki', 'Es Nochevieja: el 31 de diciembre.', 99, 4.2),
+    ('r1', 'ruki', 'A las 12, el reloj da 12 campanadas.', 208, 4.0),
     ('o1', 'bolita', '¡Las contamos con palmadas!', 312, 3.0),
-    ('l1', 'luma', 'Muchas familias toman doce uvas.', 392, 3.4),
+    ('l1', 'luma', 'Muchas familias toman 12 uvas.', 392, 3.4),
     ('g1', 'gruno', 'Peladas y partidas por un adulto. ¡Y sin prisa!', 482, 3.9),
-    ('p1', 'pimo', '¡Mira! ¡Ya son las doce!', 584, 2.8),
+    ('m2', 'moki', '¡Mira! ¡Ya son las doce!', 584, 2.8),
     ('b1', 'bopi', 'Con la última campanada empieza el año nuevo.', 800, 4.2),
     ('p2', 'pimo', '¡Feliz año nuevo!', 909, 2.4),
 ]

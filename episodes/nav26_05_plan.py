@@ -1,17 +1,17 @@
 FPS = 24
-TOTAL = 952
+TOTAL = 905
 MOOD = 'happy'
 ENV = 'casa'
 COSTUME = 'winter'
 LINES = [
-    ('p6', 'pimo', '¡Luma, mira! ¡Hoy es veinticuatro de diciembre!', 12, 4.2),
-    ('l1', 'luma', 'Nochebuena es la noche antes de Navidad.', 119, 4.5),
-    ('b1', 'bopi', 'Muchas familias se juntan para cenar.', 233, 4.2),
-    ('p2', 'pimo', '¡En mi casa cenamos con los abuelos!', 340, 4.2),
-    ('l2', 'luma', 'En la mía ponemos un belén.', 447, 3.5),
-    ('b2', 'bopi', 'En otras casas cantan canciones juntos.', 537, 4.4),
-    ('l3', 'luma', 'Cada familia lo celebra a su manera.', 649, 4.2),
-    ('p7', 'pimo', '¡Qué bien! ¡Nochebuena es la noche del veinticuatro!', 756, 4.6),
+    ('p8', 'pimo', '¡Hoy es Nochebuena!', 12, 2.4),
+    ('l5', 'luma', 'Es la noche del 24 de diciembre, antes de Navidad.', 78, 4.6),
+    ('b1', 'bopi', 'Muchas familias se juntan para cenar.', 196, 4.2),
+    ('p2', 'pimo', '¡En mi casa cenamos con los abuelos!', 303, 4.2),
+    ('l2', 'luma', 'En la mía ponemos un belén.', 410, 3.5),
+    ('b2', 'bopi', 'En otras casas cantan canciones juntos.', 500, 4.4),
+    ('l3', 'luma', 'Cada familia lo celebra a su manera.', 612, 4.2),
+    ('b3', 'bopi', 'Nochebuena es la noche del 24.', 719, 4.2),
 ]
 SFX = []
 META = {

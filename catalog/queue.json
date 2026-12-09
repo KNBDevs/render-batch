@@ -1091,7 +1091,7 @@
  {
   "id": "nav26_06",
   "template": "episode",
-  "status": "draft",
+  "status": "approved",
   "title": "¿Qué día es Navidad? 🎄🎁 El 25 de diciembre",
   "cast": [
    "bolita",
@@ -1104,7 +1104,7 @@
  {
   "id": "edu_03",
   "template": "episode",
-  "status": "draft",
+  "status": "approved",
   "title": "Cómo dar las gracias por un regalo 🎁🧦",
   "cast": [
    "bolita",

@@ -8598,5 +8598,25 @@
   "engine": "gemini",
   "voice": "Iapetus",
   "dev": 1.9
+ },
+ "ep_nav26_05_b3": {
+  "hash": "da0ce1d5eece",
+  "dur": 3.43,
+  "text": "Nochebuena es la noche del 24.",
+  "asr": 0.8,
+  "heard": "Noche buena es la noche del 24.",
+  "engine": "gemini",
+  "voice": "Iapetus",
+  "dev": 0.5
+ },
+ "ep_nav26_05_l5": {
+  "hash": "fa14e612de1d",
+  "dur": 4.72,
+  "text": "Es la noche del 24 de diciembre, antes de Navidad.",
+  "asr": 1.0,
+  "heard": "Es la noche del 24 de diciembre, antes de Navidad.",
+  "engine": "gemini",
+  "voice": "Leda",
+  "dev": -5.7
  }
 }

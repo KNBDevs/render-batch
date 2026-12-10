@@ -8618,5 +8618,45 @@
   "engine": "gemini",
   "voice": "Leda",
   "dev": -5.7
+ },
+ "ep_nav26_08_g1": {
+  "hash": "d13dd1e380f5",
+  "dur": 4.37,
+  "text": "Peladas y partidas por un adulto. ¡Y sin prisa!",
+  "asr": 1.0,
+  "heard": "Peladas y partidas por un adulto y sin prisa.",
+  "engine": "gemini",
+  "voice": "Algenib",
+  "dev": 2.8
+ },
+ "ep_nav26_08_l1": {
+  "hash": "5a21865c0d8c",
+  "dur": 2.46,
+  "text": "Muchas familias toman 12 uvas.",
+  "asr": 0.83,
+  "heard": "Muchas familias toman 12 horas.",
+  "engine": "gemini",
+  "voice": "Leda",
+  "dev": -4.4
+ },
+ "ep_nav26_08_m1": {
+  "hash": "75369c894aa0",
+  "dur": 3.17,
+  "text": "¡Hoy es la última noche del año!",
+  "asr": 1.0,
+  "heard": "Hoy es la última noche del año.",
+  "engine": "gemini",
+  "voice": "Enceladus",
+  "dev": 1.0
+ },
+ "ep_nav26_08_m2": {
+  "hash": "89719421d32f",
+  "dur": 2.56,
+  "text": "¡Mira! ¡Ya son las doce!",
+  "asr": 1.0,
+  "heard": "¡Mira! Ya son las doce.",
+  "engine": "gemini",
+  "voice": "Enceladus",
+  "dev": 4.75
  }
 }

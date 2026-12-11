@@ -8658,5 +8658,25 @@
   "engine": "gemini",
   "voice": "Enceladus",
   "dev": 4.75
+ },
+ "ep_nav26_08_r1": {
+  "hash": "f8b1bce9573f",
+  "dur": 3.67,
+  "text": "A las 12, el reloj da 12 campanadas.",
+  "asr": 1.0,
+  "heard": "A las 12, el reloj da 12 campanadas.",
+  "engine": "gemini",
+  "voice": "Umbriel",
+  "dev": 1.66
+ },
+ "ep_nav26_08_t1": {
+  "hash": "ff7cbfdc41af",
+  "dur": 3.15,
+  "text": "Es Nochevieja: el 31 de diciembre.",
+  "asr": 1.0,
+  "heard": "Es Nochevieja el 31 de diciembre.",
+  "engine": "gemini",
+  "voice": "Fenrir",
+  "dev": -8.0
  }
 }

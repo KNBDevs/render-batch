@@ -44,11 +44,13 @@ def fetch():
     return out
 
 
-def audit(db, now):
-    seen = {i: r for i, r in db.items() if r["hist"] and max(r["hist"]) == now}
+def audit(db, now, ids=None):
+    ids = set(ids or [])
+    seen = {i: r for i, r in db.items() if i in ids or (r["hist"] and max(r["hist"]) == now)}
+    prev = max((sum(1 for r in db.values() if d in r["hist"]) for d in {d for r in db.values() for d in r["hist"] if d != now}), default=0)
     groups = {}
     for i, r in seen.items():
-        groups.setdefault(r.get("episode") or norm(r["title"].split("#")[0]), []).append((i, list(r["hist"].values())[-1][0] or 0))
+        groups.setdefault(r.get("episode") or norm(r["title"].split("#")[0]), []).append((i, (list(r["hist"].values())[-1][0] if r["hist"] else 0) or 0))
     lines = []
     for k, g in sorted(groups.items()):
         if len(g) > 1:
@@ -59,6 +61,9 @@ def audit(db, now):
         if norm(r["title"]) == "unknown":
             lines.append(f"- Vídeo `unknown` público: {i} — revisar")
     sched = json.load(open(os.path.join(ROOT, "state", "schedule.json")))
+    if len(seen) < 0.9 * prev:
+        lines.append(f"- Lectura del canal incompleta ({len(seen)} de ~{prev} vídeos): comprobación de no visibles omitida")
+        sched = {}
     have = {r.get("episode") for r in seen.values()}
     for e, t in sorted(sched.items()):
         try:
@@ -77,7 +82,8 @@ def main():
     tm = titles()
     vp = os.path.join(ROOT, "state", "videos.json")
     byid = {i: e for e, ids in (json.load(open(vp)) if os.path.exists(vp) else {}).items() for i in ids}
-    for v in fetch():
+    vids = fetch()
+    for v in vids:
         if not v["title"]:
             continue
         k = norm(v["title"].split("#")[0])[:40]
@@ -92,7 +98,7 @@ def main():
         if v["views"] is not None:
             rec["hist"][now] = [v["views"], v.get("likes")]
     json.dump(db, open(OUT, "w"), ensure_ascii=False, indent=1)
-    audit(db, now)
+    audit(db, now, [v["id"] for v in vids])
     rows = sorted(db.values(), key=lambda r: -(list(r["hist"].values())[-1][0] if r["hist"] else 0))
     for r in rows[:50]:
         h = list(r["hist"].values())[-1] if r["hist"] else [None, None]

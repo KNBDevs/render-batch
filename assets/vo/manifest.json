@@ -8678,5 +8678,15 @@
   "engine": "gemini",
   "voice": "Fenrir",
   "dev": -8.0
+ },
+ "ep_nav26_05_p8": {
+  "hash": "eed1b4c03ece",
+  "dur": 1.41,
+  "text": "¡Hoy es Nochebuena!",
+  "asr": 1.0,
+  "heard": "¡Hoy es noche buena!",
+  "engine": "gemini",
+  "voice": "Puck",
+  "dev": -7.65
  }
 }

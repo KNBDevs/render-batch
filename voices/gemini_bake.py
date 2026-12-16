@@ -111,7 +111,8 @@ def norm(t):
         t = t.replace(k, v)
     t = "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
     t = t.replace("v", "b")
-    return re.sub(r"[^a-zñ ]+", " ", t).split()
+    t = re.sub(r"[^a-zñ ]+", " ", t)
+    return re.sub(r"\bnoche\s+(buena|bieja)\b", r"noche\1", t).split()
 
 
 def align(x, sr, texts, asr):

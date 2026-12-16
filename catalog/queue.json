@@ -1078,7 +1078,7 @@
  {
   "id": "nav26_05",
   "template": "episode",
-  "status": "draft",
+  "status": "approved",
   "title": "¿Qué es la Nochebuena? 🌙🎄 La noche del 24 de diciembre",
   "cast": [
    "bopi",
@@ -1086,8 +1086,7 @@
    "pimo"
   ],
   "batch": "navidad_2026",
-  "publish_local": "2026-12-24T18:30",
-  "note": "voces p8/l5/b3 pendientes del bake; preview y aprobación el 16/12"
+  "publish_local": "2026-12-24T18:30"
  },
  {
   "id": "nav26_06",
@@ -1118,7 +1117,7 @@
  {
   "id": "nav26_07",
   "template": "episode",
-  "status": "draft",
+  "status": "approved",
   "title": "¿Cuándo llegan los Reyes Magos? 👑👞",
   "cast": [
    "ruki",

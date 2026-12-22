@@ -2,6 +2,7 @@ import json, os, sys, subprocess, glob, importlib.util, unicodedata, re
 from datetime import datetime, timedelta, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
+from views import counts
 OUT = os.path.join(ROOT, "state", "stats.json")
 URL = os.environ.get("CHANNEL_URL", "https://www.youtube.com/@Pimoruki/shorts")
 
@@ -32,15 +33,13 @@ def fetch():
     out = []
     for e in data.get("entries", []):
         vid = e["id"]
-        if e.get("view_count") is None:
-            j = subprocess.run(["yt-dlp", "--extractor-args", "youtube:lang=es", "-j", "--skip-download", f"https://www.youtube.com/shorts/{vid}"],
-                               capture_output=True, text=True, timeout=120)
-            try:
-                e = {**e, **json.loads(j.stdout)}
-            except Exception:
-                pass
         out.append({"id": vid, "title": e.get("title"), "views": e.get("view_count"),
                     "likes": e.get("like_count"), "date": e.get("upload_date") or e.get("timestamp")})
+    exact = counts([v["id"] for v in out])
+    for v in out:
+        if exact.get(v["id"]) is not None:
+            v["views"] = exact[v["id"]]
+    print("VIEWS", sum(v["views"] is not None for v in out), "/", len(out))
     return out
 
 
